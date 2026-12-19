@@ -2,7 +2,7 @@
 # Stage: base
 # Shared tooling. Used by CI directly (target=base) and as the foundation for the dev stage.
 # ==========================================================================================
-FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS base
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c AS base
 
 ARG HELM_VERSION=3.18.0
 ARG YAMLFMT_VERSION=0.21.0
