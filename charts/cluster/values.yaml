@@ -468,7 +468,7 @@ exports:
         value: cluster-resource-set-install-once
       # https://github.com/unbyte-de/container-images/pkgs/container/container-images%2Fhelm-kubectl
       # TODO renovate
-      jobImage: ghcr.io/unbyte-de/container-images/helm-kubectl:0.3.0@sha256:70c4d36234ae2655f71559b4fa97feac53c5287c72cbd13f3387a1ca6ff1926f
+      jobImage: ghcr.io/unbyte-de/container-images/helm-kubectl:0.4.0@sha256:c76c4f5095e625dad51c5e695ae06bf8401c9ff3ee5d2015537605c5a14c7a65
       # extraRoles:
       resources:
         10-cilium:
